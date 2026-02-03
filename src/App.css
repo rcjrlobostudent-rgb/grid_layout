@@ -1,0 +1,88 @@
+/* Reset and outer green border */
+.main-wrapper {
+  padding: 20px;
+  background-color: #f0fdf4;
+  min-height: 100vh;
+}
+
+.grid-layout-container {
+  border: 10px solid #2e7d32; /* Green outer border */
+  background-color: #dcedc8;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  /* Make container span nearly the full viewport like image 1 */
+  width: calc(100vw - 32px);
+  max-width: none;
+  box-sizing: border-box;
+}
+
+/* Row Styling (Blue Outlines) */
+.row-wrapper {
+  display: grid;
+  /* wider center columns so the name boxes appear larger and centered like image 1 */
+  grid-template-columns: 1fr 0.9fr 0.9fr 1fr;
+  gap: 20px;
+  padding: 12px;
+}
+
+.blue-outline {
+  border: 5px solid #1a73e8; /* Bright blue border */
+}
+
+/* Middle Content Grid */
+.body-grid {
+  display: grid;
+  /* left column larger to match the prominent left panel in image 1 */
+  grid-template-columns: 2fr 1fr; 
+  gap: 20px;
+}
+
+.stack-column {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Box & Color Definitions */
+.box-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.8rem;
+  color: white;
+  min-height: 100px;
+}
+
+/* Colors based on Image 1 & 2 */
+.sidebar-peach { background-color: #ffccbc; border: 2px solid #ffab91; }
+.sidebar-purple { background-color: #d1c4e9; border: 2px solid #9575cd; }
+
+.name-component { 
+  background-color: #ffcdd2; 
+  border: 4px solid #ff1744; /* Red border */
+  color: #fff;
+  /* make the name boxes larger and more prominent */
+  font-size: 2.2rem;
+  padding: 8px 18px;
+}
+
+.info-component { 
+  background-color: #ffe0b2; 
+  border: 4px solid #ff9800; /* Orange border */
+  color: #fff;
+}
+
+.large-red { 
+  background-color: #f28b82; 
+  border: 3px solid #b71c1c; 
+  height: 460px; 
+}
+
+.stack-red { 
+  background-color: #f28b82; 
+  border: 3px solid #b71c1c; 
+  flex-grow: 1; 
+}
